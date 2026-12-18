@@ -1,6 +1,6 @@
 from setuptools import setup, find_packages
 
-VERSION = "0.7"
+VERSION = "0.7.1"
 
 REQUIRES = ["aiohttp"]
 
@@ -9,7 +9,6 @@ setup(
     version=VERSION,
     url="https://github.com/robmarkcole/London-tube-status",
     author="Robin Cole",
-    author_email="robmarkcole@gmail.com",
     description="Parse London tube data into a dictionary",
     install_requires=REQUIRES,
     packages=find_packages(),
